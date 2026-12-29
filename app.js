@@ -1,7 +1,4 @@
-
-
-       
-       const entries = [
+const entries = [
          { reference: "창세기 1장 1절", verse: "태초에 하나님이 천지를 창조하시니라" },
            { reference: "창세기 28장 15절", verse: "내가 너와 함께 있어 네가 어디로 가든지 너를 지키며" },
              { reference: "출애굽기 14장 14절", verse: "여호와께서 너희를 위하여 싸우시리니 너희는 가만히 있을지니라" },
@@ -118,6 +115,7 @@
                                                                                                                                                                                                                                             const dateKey = `${parts.year}-${parts.month}-${parts.day}`;
 
                                                                                                                                                                                                                                               let hash = 0;
+
                                                                                                                                                                                                                                                 for (let i = 0; i < dateKey.length; i++) {
                                                                                                                                                                                                                                                     hash = (hash * 31 + dateKey.charCodeAt(i)) >>> 0;
                                                                                                                                                                                                                                                       }
@@ -127,7 +125,7 @@
                                                                                                                                                                                                                                                           return {
                                                                                                                                                                                                                                                               verse: entries[index],
                                                                                                                                                                                                                                                                   index: index + 1,
-                                                                                                                                                                                                                                                                      dateKey
+                                                                                                                                                                                                                                                                      dateKey: dateKey
                                                                                                                                                                                                                                                                         };
                                                                                                                                                                                                                                                                         }
 
@@ -161,7 +159,3 @@
                                                                                                                                                                                                                                                                                                                     } else {
                                                                                                                                                                                                                                                                                                                       showTodayVerse();
                                                                                                                                                                                                                                                                                                                       }
-                                                                                                                                                                                                           }
-                                                                                                                      
-                                                                                      
-                                                                                                                                                                                                                                                           
